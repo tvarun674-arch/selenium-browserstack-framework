@@ -1,0 +1,17 @@
+userName: "${BROWSERSTACK_USERNAME}"
+accessKey: "${BROWSERSTACK_ACCESS_KEY}"
+projectName: Varun-Selenium-BrowserStack-Framework
+buildName: Varun-Selenium-BrowserStack-Framework-Build
+platforms:
+  - os: Windows
+    osVersion: "11"
+    browserName: chrome
+    browserVersion: "158.0"
+  - os: Windows
+    osVersion: "11"
+    browserName: firefox
+    browserVersion: "161.0"
+parallelsPerPlatform: 1
+browserstackLocal: false
+debug: true
+testObservability: true
